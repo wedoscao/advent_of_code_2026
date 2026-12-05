@@ -10,7 +10,7 @@ Solutions for [Advent of Code](https://adventofcode.com/) 2026 written in C++.
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/wedoscao/advent_of_code_2026.git](https://github.com/wedoscao/advent_of_code_2026.git)
+   git clone https://github.com/wedoscao/advent_of_code_2026.git
    cd advent_of_code_2026
 
 ## License
